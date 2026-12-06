@@ -1,7 +1,7 @@
 # tesseract_nanobind
 
 [![CI Status](https://github.com/hironow/Coders/actions/workflows/tesseract-nanobind-ci.yaml/badge.svg)](https://github.com/hironow/Coders/actions/workflows/tesseract-nanobind-ci.yaml)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 
 **High-performance Tesseract OCR Python bindings with full tesserocr API compatibility.**
 
@@ -14,7 +14,7 @@ A drop-in replacement for tesserocr that's **1.56x faster** than pytesseract wit
 ✅ **Near-tesserocr performance** - Only 8% slower, often negligible
 ✅ **Zero-copy NumPy** - Efficient array handling without conversions
 ✅ **163 passing tests** - Comprehensive test coverage
-✅ **Python 3.10-3.14** - Modern Python support
+✅ **Python 3.11-3.14** - Modern Python support
 
 ## Quick Start
 
@@ -195,7 +195,7 @@ See `just --list` for all available commands.
 
 ## System Requirements
 
-- **Python:** 3.10, 3.11, 3.12, 3.13, or 3.14
+- **Python:** 3.11, 3.12, 3.13, or 3.14
 - **Tesseract:** 5.0+ (system installation required)
 - **NumPy:** 2.0+
 - **Pillow:** 12.0+ (for image loading)

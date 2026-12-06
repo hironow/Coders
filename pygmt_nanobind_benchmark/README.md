@@ -1,6 +1,6 @@
 # pygmt_nb
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-green.svg)](LICENSE)
 
 **High-performance PyGMT reimplementation with complete API compatibility.**
@@ -14,7 +14,7 @@ A drop-in replacement for PyGMT that's **9.78x faster** with direct GMT C API ac
 ✅ **100% API coverage** - All 64 PyGMT functions implemented
 ✅ **No Ghostscript dependency** - Native PostScript output
 ✅ **104 passing tests** - Comprehensive test coverage
-✅ **Python 3.10-3.14** - Modern Python support
+✅ **Python 3.11-3.14** - Modern Python support
 ✅ **Cross-platform** - Linux, macOS, Windows
 
 ## Quick Start
@@ -298,7 +298,7 @@ All core functionality validated successfully. See [docs/VALIDATION.md](docs/VAL
 
 ## System Requirements
 
-- **Python:** 3.10, 3.11, 3.12, 3.13, or 3.14
+- **Python:** 3.11, 3.12, 3.13, or 3.14
 - **GMT:** 6.x (system installation required)
 - **NumPy:** 2.0+
 - **pandas:** 2.2+

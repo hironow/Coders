@@ -11,7 +11,7 @@ Before installing mlt-nb, ensure you have:
    - Ubuntu/Debian: `sudo apt-get install libmlt-dev libmlt++-dev`
    - Fedora: `sudo dnf install mlt-devel`
 
-2. **Python** 3.10 or later
+2. **Python** 3.11 or later
 
 3. **CMake** 3.16 or later
 
