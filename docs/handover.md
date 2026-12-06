@@ -17,7 +17,7 @@ Local `just check` passed with Python 3.11: Tesseract 166 passed;
 PyGMT 104 passed, one existing unimplemented grid-input test skipped.
 Ruff, ty, actionlint, and Semgrep reported no findings.
 The three getter regression tests failed before the fix and pass after it.
-CI covers Python 3.10 through 3.14. Wheel builds will be checked by manual workflow dispatch without publishing
+CI covers Python 3.11 through 3.14. Wheel builds will be checked by manual workflow dispatch without publishing
 a release.
 
 ## Next actions

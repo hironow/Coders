@@ -16,7 +16,7 @@ Create a high-performance Python binding for the MLT framework using `nanobind` 
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.11+
 - CMake 3.16+
 - MLT Framework 7.x+ (libmlt and libmlt++)
 - NumPy 2.0+

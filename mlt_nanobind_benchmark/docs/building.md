@@ -7,7 +7,7 @@ This document describes how to build mlt-nb from source.
 ### System Requirements
 
 - **Operating System**: Linux, macOS, or Windows
-- **Python**: 3.10 or later
+- **Python**: 3.11 or later
 - **CMake**: 3.16 or later
 - **C++ Compiler**: GCC 7+, Clang 7+, or MSVC 2019+
 - **MLT Framework**: 7.x or later with development files
